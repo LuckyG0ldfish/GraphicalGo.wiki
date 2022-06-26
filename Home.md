@@ -21,3 +21,8 @@ echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
 echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
 echo 'export GO111MODULE=auto' >> ~/.bashrc
 source ~/.bashrc
+
+
+https://github.com/fyne-io/fyne
+go get fyne.io/fyne/v2
+fyne.io/fyne/v2/cmd/fyne_settings
